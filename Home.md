@@ -1,1 +1,1 @@
-Welcome to the JMMaterialTableView wiki!
+Hello, welcome to the JMMaterialTableView wiki!
